@@ -4,6 +4,151 @@
   "methodologyNotes": "Official pricing pages were re-fetched on 2026-06-18: litmus.com/pricing (shows only Enterprise contact-sales; no self-serve prices published), mailgun.com/pricing/inspect, emailonacid.com/pricing, mailtrap.io/pricing (Email Sandbox section), mailosaur.com/pricing, testi.at/pricing (JavaScript-rendered, not machine-readable), and mailpit.axllent.org plus github.com/axllent/mailpit. Litmus self-serve pricing is no longer displayed on the official pricing page; the $500/mo Core figure is corroborated by Capterra and multiple third-party trackers (xhtmlteam, emailexpert, machinecdn) reporting the Aug 2025 Validity overhaul. Litmus annual discount is reported only vaguely (10-20%) and not published as an exact figure, so it is set null. Mailosaur prices shown are the published annual-billing rates ($20/$50 per month billed annually); the monthly-billing rate is not published, so the draft's $25/$62.50 'monthly' figures were removed as unverifiable inflation. Mailtrap SOC 2 Type 2 is explicitly stated on the pricing/compliance pages. Testi@ prices ($7/2-day, $14/31-day, $50/6-month) are corroborated by saasworthy/spotsaas/G2; the supported-client count is reported as ~50 (not 130+) by those sources, so the inflated count was corrected. accessedAt 2026-06-18.",
   "vendors": [
     {
+      "slug": "mailslurp",
+      "name": "MailSlurp",
+      "domain": "mailslurp.com",
+      "hipaa": null,
+      "baa": null,
+      "bilingual": null,
+      "integrations": [
+        "Playwright",
+        "Cypress",
+        "Selenium",
+        "Postman"
+      ],
+      "provenance": "MailSlurp is the email and SMS testing service at mailslurp.com. Its official client README at commit e740aabfbfe406a7fee36b63f937c2be58fac5fd, dated 2026-03-31, names MailSlurp, links the same domain and describes creating email addresses and receiving messages for tests: https://raw.githubusercontent.com/mailslurp/mailslurp-client/e740aabfbfe406a7fee36b63f937c2be58fac5fd/README.md. Commit date: https://api.github.com/repos/mailslurp/mailslurp-client/commits/e740aabfbfe406a7fee36b63f937c2be58fac5fd. Both were read by the named crawler on 2026-12-10; this is evidence of the same product more than 183 days earlier. The vendor's pricing catalog separately gives USD prices per month and per year. Monthly fields hold the month-billed amounts, not annual equivalents; annual totals appear in the notes. Its catalog also lists Starter at $19.99/month or $219.99/year, Pro at $69/month or $549.99/year, and Growth at $199/month or $1,999/year; availability of those individual plans for new signups was not confirmed. The FAQ distinguishes packages for new checkout from existing plans, so these individual plans are not used as entry prices: https://app.mailslurp.com/pricing/catalog.md and https://app.mailslurp.com/pricing/faq.md.",
+      "plans": [
+        {
+          "name": "Free",
+          "monthlyUsd": 0,
+          "minutesIncluded": null,
+          "callsIncluded": null,
+          "overagePerMin": null,
+          "overagePerCall": null,
+          "annualDiscountPct": null,
+          "billingModel": "flat",
+          "notes": "One user; 250 emails received per month, with a 50 per day limit, and 100 inboxes created per month; temporary inboxes only. API, SDKs and webhooks included. No card needed.",
+          "source": {
+            "url": "https://app.mailslurp.com/pricing/",
+            "accessedAt": "2026-12-10"
+          }
+        },
+        {
+          "name": "Messaging APIs package",
+          "monthlyUsd": 49,
+          "minutesIncluded": null,
+          "callsIncluded": null,
+          "overagePerMin": null,
+          "overagePerCall": null,
+          "annualDiscountPct": null,
+          "billingModel": "flat",
+          "notes": "$49 billed monthly or $529 billed yearly. Available for new package checkout; one person, 5,000 received emails and 1,000 inbox creations per month. Eligible overages billed separately.",
+          "source": {
+            "url": "https://app.mailslurp.com/pricing/catalog.md",
+            "accessedAt": "2026-12-10"
+          }
+        },
+        {
+          "name": "Email Quality package",
+          "monthlyUsd": 79,
+          "minutesIncluded": null,
+          "callsIncluded": null,
+          "overagePerMin": null,
+          "overagePerCall": null,
+          "annualDiscountPct": null,
+          "billingModel": "flat",
+          "notes": "$79 billed monthly or $849 billed yearly. Available for new package checkout; one person, device previews and inbox placement tests. Eligible overages billed separately.",
+          "source": {
+            "url": "https://app.mailslurp.com/pricing/catalog.md",
+            "accessedAt": "2026-12-10"
+          }
+        },
+        {
+          "name": "Messaging APIs + Email Quality package",
+          "monthlyUsd": 128,
+          "minutesIncluded": null,
+          "callsIncluded": null,
+          "overagePerMin": null,
+          "overagePerCall": null,
+          "annualDiscountPct": null,
+          "billingModel": "flat",
+          "notes": "$128 billed monthly or $1,378 billed yearly. Available for new package checkout; both products on one subscription, shared allowances use the higher amount and shared usage is billed once. Eligible overages billed separately.",
+          "source": {
+            "url": "https://app.mailslurp.com/pricing/catalog.md",
+            "accessedAt": "2026-12-10"
+          }
+        },
+        {
+          "name": "Enterprise",
+          "monthlyUsd": null,
+          "minutesIncluded": null,
+          "callsIncluded": null,
+          "overagePerMin": null,
+          "overagePerCall": null,
+          "annualDiscountPct": null,
+          "billingModel": "custom",
+          "notes": "Custom capacity and pricing; contact sales.",
+          "source": {
+            "url": "https://app.mailslurp.com/pricing/catalog.md",
+            "accessedAt": "2026-12-10"
+          }
+        }
+      ],
+      "enrichment": {
+        "compliance": {
+          "hipaa": null,
+          "soc2": null,
+          "gdpr": null,
+          "source": null
+        },
+        "freeTier": true,
+        "freeTrialDays": 7,
+        "keyIntegrations": [
+          "Playwright",
+          "Cypress",
+          "Selenium",
+          "Postman"
+        ],
+        "limits": [
+          "Free: 250 received emails per month, capped at 50 per day, and 100 inbox creations per month",
+          "Free inboxes are temporary",
+          "Phone numbers are charged separately on supported paid plans"
+        ],
+        "keyFeatures": [
+          "Email and SMS testing for signup and authentication flows",
+          "API, SDKs and webhooks",
+          "Email preview and inbox placement tests"
+        ],
+        "bestFor": [
+          "Developers testing application email",
+          "QA teams automating signup and authentication tests"
+        ],
+        "sources": [
+          {
+            "url": "https://www.mailslurp.com/",
+            "accessedAt": "2026-12-10"
+          },
+          {
+            "url": "https://app.mailslurp.com/pricing/",
+            "accessedAt": "2026-12-10"
+          },
+          {
+            "url": "https://app.mailslurp.com/pricing/catalog.md",
+            "accessedAt": "2026-12-10"
+          },
+          {
+            "url": "https://app.mailslurp.com/pricing/catalog.jsonld",
+            "accessedAt": "2026-12-10"
+          },
+          {
+            "url": "https://app.mailslurp.com/pricing/faq.md",
+            "accessedAt": "2026-12-10"
+          }
+        ],
+        "provenance": "The maker describes email and SMS testing, SDK integrations and the Free tier. SMS phone numbers are not included on Free. Package trials are subject to eligibility and terms shown at checkout."
+      }
+    },
+    {
       "slug": "litmus",
       "name": "Litmus",
       "domain": "litmus.com",

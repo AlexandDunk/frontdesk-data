@@ -1027,7 +1027,7 @@
     },
     {
       "slug": "mailfloss",
-      "name": "Mailfloss",
+      "name": "mailfloss",
       "domain": "mailfloss.com",
       "hipaa": null,
       "baa": null,
@@ -1042,8 +1042,23 @@
         "Drip",
         "Zapier"
       ],
-      "provenance": "Official pricing page https://www.mailfloss.com/pricing fetched 2026-06-14 — complete plan data returned including three named tiers with monthly prices, credits, and overage rates. 40+ integrations stated on page. No HIPAA/BAA mentioned.",
+      "provenance": "The maker's pricing page was read by the named crawler on 2026-12-10. It describes a free allowance of 500 verifications each month, paid subscriptions, and prepaid credits for one-time verification. The displayed subscription prices were visible, but the pricing reader could not switch the billing control; the existing paid price dates are therefore unchanged.",
       "plans": [
+        {
+          "name": "Free",
+          "monthlyUsd": 0,
+          "minutesIncluded": null,
+          "callsIncluded": null,
+          "overagePerMin": null,
+          "overagePerCall": null,
+          "annualDiscountPct": null,
+          "billingModel": "flat",
+          "notes": "500 verifications per month, every month. Paid subscriptions provide automatic daily cleanup; prepaid credits are also offered for one-time verification.",
+          "source": {
+            "url": "https://mailfloss.com/pricing/",
+            "accessedAt": "2026-12-10"
+          }
+        },
         {
           "name": "Lite",
           "monthlyUsd": 29,
@@ -1051,9 +1066,9 @@
           "callsIncluded": null,
           "overagePerMin": null,
           "overagePerCall": null,
-          "annualDiscountPct": 10,
+          "annualDiscountPct": null,
           "billingModel": "flat",
-          "notes": "$29/month (or 10% off prepaid annual). 10,000 verifications/month. Overage: $0.005/email. Automatic daily list cleanup, real-time API, webhooks. 7-day free trial (credit card required).",
+          "notes": "$29/month in the existing record; 10,000 verifications/month. Automatic daily list cleanup, real-time API, webhooks. 7-day free trial (credit card required). The 2026-12-10 reader could not switch the billing control to verify both billing bases.",
           "source": {
             "url": "https://www.mailfloss.com/pricing",
             "accessedAt": "2026-11-26"
@@ -1066,9 +1081,9 @@
           "callsIncluded": null,
           "overagePerMin": null,
           "overagePerCall": null,
-          "annualDiscountPct": 15,
+          "annualDiscountPct": null,
           "billingModel": "flat",
-          "notes": "$59/month (or 15% off prepaid annual). 25,000 verifications/month. Overage: $0.003/email. 10 ESP connections.",
+          "notes": "$59/month in the existing record; 25,000 verifications/month and 10 ESP connections. The 2026-12-10 reader could not switch the billing control to verify both billing bases.",
           "source": {
             "url": "https://www.mailfloss.com/pricing",
             "accessedAt": "2026-11-26"
@@ -1081,9 +1096,9 @@
           "callsIncluded": null,
           "overagePerMin": null,
           "overagePerCall": null,
-          "annualDiscountPct": 20,
+          "annualDiscountPct": null,
           "billingModel": "flat",
-          "notes": "$209/month (or 20% off prepaid annual). 125,000 verifications/month. Overage: $0.001/email. Unlimited ESP integrations, SSO.",
+          "notes": "$209/month in the existing record; 125,000 verifications/month. Unlimited ESP integrations, SSO. The 2026-12-10 reader could not switch the billing control to verify both billing bases.",
           "source": {
             "url": "https://www.mailfloss.com/pricing",
             "accessedAt": "2026-11-26"
@@ -1100,7 +1115,7 @@
             "accessedAt": "2026-06-15"
           }
         },
-        "freeTier": false,
+        "freeTier": true,
         "freeTrialDays": 7,
         "keyIntegrations": [
           "Mailchimp",
@@ -1118,11 +1133,12 @@
           "REST API"
         ],
         "limits": [
-          "Lite: 10,000 verifications/month; overage $0.005/email",
-          "Business: 25,000 verifications/month; overage $0.003/email; 10 ESP connections",
-          "Pro: 125,000 verifications/month; overage $0.001/email; unlimited ESP connections",
-          "7-day free trial (no credit card required per features page)",
-          "No PAYG option; subscription-only billing model"
+          "Free: 500 verifications per month",
+          "Lite: 10,000 verifications/month",
+          "Business: 25,000 verifications/month; 10 ESP connections",
+          "Pro: 125,000 verifications/month; unlimited ESP connections",
+          "7-day subscription trial requires a credit card",
+          "Prepaid credits are available for one-time verification and do not expire"
         ],
         "keyFeatures": [
           "Autofloss: automatic daily cleanup of new subscribers from past 24 hours",
@@ -1144,6 +1160,10 @@
         ],
         "sources": [
           {
+            "url": "https://mailfloss.com/pricing/",
+            "accessedAt": "2026-12-10"
+          },
+          {
             "url": "https://www.mailfloss.com/",
             "accessedAt": "2026-06-15"
           },
@@ -1156,7 +1176,7 @@
             "accessedAt": "2026-06-15"
           }
         ],
-        "provenance": "No HIPAA, SOC2, or explicit GDPR certification found on any Mailfloss page fetched 2026-06-15. Privacy policy (mailfloss.com/privacy) references Standard Contractual Clauses and GDPR applicability language but no formal GDPR certification or audit attestation stated; gdpr field set to null. Free tier false; 7-day trial confirmed from mailfloss.com/features fetched 2026-06-15 (no credit card required per features page, credit card required per pricing page — using more conservative pricing page statement). Features from mailfloss.com and mailfloss.com/features fetched 2026-06-15."
+        "provenance": "The named crawler read the pricing page on 2026-12-10: 500 free verifications per month, prepaid credits, and a seven-day subscription trial requiring a card. Compliance remains unknown from the prior review. The pricing reader did not move the annual/monthly control, so the existing paid prices retain their previous read dates; the differing previously recorded annual discounts and overage figures were not confirmed by this read."
       }
     },
     {

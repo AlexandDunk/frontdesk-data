@@ -4,6 +4,120 @@
   "methodologyNotes": "Prices fetched directly from official vendor pricing pages where available. TechSmith (Camtasia, Snagit) and Movavi official pages returned EUR prices due to geo-IP routing; USD prices for Camtasia and Snagit sourced from GetApp and SoftwareAdvice aggregators (noted in provenance). Movavi excluded because no verified USD price could be found from any source. Vimeo annual-billing monthly rates corrected on verification to $12 (Starter) / $25 (Standard) / $75 (Advanced) per uscreen.tv and multiple aggregators; prior $13/$26/$76 figures were each $1 too high and were fixed. Camtasia Starter monthlyUsd set to null: Capterra describes a free watermarked tier but the official TechSmith page lists Starter as a paid ~EUR 39.57/year subscription, so the free claim could not be confirmed. Camtasia Pro ($499/yr), Snagit Individual ($39/yr) and Business ($48/yr), and Loom Business ($18 m2m / ~$15 annual) and Business+AI ($24 m2m / ~$20 annual) were independently confirmed and left unchanged. OBS Studio is free/open-source with no paid tiers. All prices are recurring monthly costs expressed as the annualized monthly rate where annual-only billing applies. accessedAt = 2026-06-14 on all sources.",
   "vendors": [
     {
+      "slug": "screencastify",
+      "name": "Screencastify",
+      "domain": "screencastify.com",
+      "hipaa": null,
+      "baa": null,
+      "bilingual": null,
+      "integrations": [
+        "Google Drive",
+        "Google Classroom",
+        "Canvas",
+        "Schoology"
+      ],
+      "provenance": "Screencastify uses the Castify name for its plans and video watermark on its pricing page. Official Screencastify pricing page read 2026-12-10. Standard monthly and annual billing prices; temporary promotion excluded.",
+      "plans": [
+        {
+          "name": "Free",
+          "monthlyUsd": 0,
+          "minutesIncluded": null,
+          "callsIncluded": null,
+          "overagePerMin": null,
+          "overagePerCall": null,
+          "annualDiscountPct": null,
+          "billingModel": "flat",
+          "notes": "Up to 10 videos; recordings up to 30 minutes. Castify watermark, editing tools and limited video requests.",
+          "source": {
+            "url": "https://www.screencastify.com/pricing",
+            "accessedAt": "2026-12-10"
+          }
+        },
+        {
+          "name": "Starter",
+          "monthlyUsd": 18,
+          "minutesIncluded": null,
+          "callsIncluded": null,
+          "overagePerMin": null,
+          "overagePerCall": null,
+          "annualDiscountPct": 61.11,
+          "billingModel": "per_seat",
+          "notes": "Monthly billing $18 per user per month; annual billing $7 per user per month. Unlimited videos, recordings up to 60 minutes and no watermark on new videos.",
+          "source": {
+            "url": "https://www.screencastify.com/pricing",
+            "accessedAt": "2026-12-10"
+          }
+        },
+        {
+          "name": "Pro",
+          "monthlyUsd": 24,
+          "minutesIncluded": null,
+          "callsIncluded": null,
+          "overagePerMin": null,
+          "overagePerCall": null,
+          "annualDiscountPct": 58.33,
+          "billingModel": "per_seat",
+          "notes": "Monthly billing $24 per user per month; annual billing $10 per user per month. Recordings up to 180 minutes, AI features, captions and transcripts, unlimited exports and video submissions.",
+          "source": {
+            "url": "https://www.screencastify.com/pricing",
+            "accessedAt": "2026-12-10"
+          }
+        },
+        {
+          "name": "Enterprise & EDU",
+          "monthlyUsd": null,
+          "minutesIncluded": null,
+          "callsIncluded": null,
+          "overagePerMin": null,
+          "overagePerCall": null,
+          "annualDiscountPct": null,
+          "billingModel": "custom",
+          "notes": "Custom pricing. Adds administrative controls, training and an assigned success manager.",
+          "source": {
+            "url": "https://www.screencastify.com/pricing",
+            "accessedAt": "2026-12-10"
+          }
+        }
+      ],
+      "enrichment": {
+        "compliance": {
+          "hipaa": null,
+          "soc2": null,
+          "gdpr": null,
+          "source": null
+        },
+        "freeTier": true,
+        "freeTrialDays": null,
+        "keyIntegrations": [
+          "Google Drive",
+          "Google Classroom",
+          "Canvas",
+          "Schoology"
+        ],
+        "limits": [
+          "Free: up to 10 videos and 30 minutes per recording",
+          "Starter: unlimited videos and 60 minutes per recording",
+          "Pro: up to 180 minutes per recording"
+        ],
+        "keyFeatures": [
+          "Screen and webcam recording",
+          "Video editing, sharing, questions and polls",
+          "Captions and AI video enhancements on Pro"
+        ],
+        "bestFor": [
+          "Browser-based screen recording",
+          "Education and team video communication"
+        ],
+        "sources": [
+          {
+            "url": "https://www.screencastify.com/pricing",
+            "accessedAt": "2026-12-10"
+          }
+        ],
+        "provenance": "Features and plan limits read from official pricing page on 2026-12-10."
+      }
+    },
+    {
       "slug": "loom",
       "name": "Loom",
       "domain": "loom.com",

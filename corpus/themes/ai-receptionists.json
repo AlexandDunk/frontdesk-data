@@ -270,7 +270,7 @@
           "billingModel": "flat",
           "source": {
             "url": "https://dialzara.com/pricing",
-            "accessedAt": "2026-11-01"
+            "accessedAt": "2026-12-15"
           },
           "corroboration": {
             "url": "https://www.cloudtalk.io/dialzara-pricing/",
@@ -288,7 +288,7 @@
           "billingModel": "flat",
           "source": {
             "url": "https://dialzara.com/pricing",
-            "accessedAt": "2026-11-01"
+            "accessedAt": "2026-12-15"
           }
         },
         {
@@ -302,7 +302,7 @@
           "billingModel": "flat",
           "source": {
             "url": "https://dialzara.com/pricing",
-            "accessedAt": "2026-11-01"
+            "accessedAt": "2026-12-15"
           }
         },
         {
@@ -316,7 +316,7 @@
           "billingModel": "flat",
           "source": {
             "url": "https://dialzara.com/pricing",
-            "accessedAt": "2026-11-01"
+            "accessedAt": "2026-12-15"
           }
         }
       ],
@@ -628,7 +628,7 @@
           "notes": "White-label branding; 3 phone numbers, 3 sub-accounts included.",
           "source": {
             "url": "https://www.trillet.ai/pricing",
-            "accessedAt": "2026-09-02"
+            "accessedAt": "2026-12-12"
           }
         },
         {
@@ -643,7 +643,7 @@
           "notes": "Custom domain + branded emails; 10 numbers, unlimited sub-accounts.",
           "source": {
             "url": "https://www.trillet.ai/pricing",
-            "accessedAt": "2026-09-02"
+            "accessedAt": "2026-12-12"
           }
         }
       ],
@@ -866,7 +866,7 @@
           "notes": "$29 per month success package, pre-paid and auto-renewing, on top of usage; models passed through at cost. 2 organizations, 5 included Vapi phone numbers, 10 concurrent calls, 30 days raw data retention, ZDR included, email support with a 2 business day response SLA.",
           "source": {
             "url": "https://vapi.ai/pricing",
-            "accessedAt": "2026-11-26"
+            "accessedAt": "2026-12-12"
           }
         },
         {
@@ -897,7 +897,7 @@
           "notes": "Custom pricing, direct sales only; models passed through at cost. Elevated organizations, concurrency and data retention; custom number of Vapi phone numbers; named support team; 1 hour P0 response SLA; 99.9% uptime SLA; custom RBAC + ZDR + SSO; dedicated SIP available.",
           "source": {
             "url": "https://vapi.ai/pricing",
-            "accessedAt": "2026-11-26"
+            "accessedAt": "2026-12-12"
           }
         }
       ],
@@ -1431,37 +1431,45 @@
           "callsIncluded": null,
           "overagePerMin": 0.39,
           "overagePerCall": null,
-          "annualDiscountPct": null,
-          "billingModel": "per_minute",
-          "unmodelable": "The first 30 seconds of every call are free, so the true bill depends on call count as well as minutes, and the record's included-minutes figure is one stored constant that cannot carry half a minute per call. A modeled figure here overstates by $0.195 per call — a third at a two-minute average, double at one minute — so the cell is left empty. Requested by the publisher, 2026-09-11.",
-          "notes": "$22.95 per user per month, billed monthly — no annual term is published anywhere on the page, so there is no saving to record. Includes unlimited US calling, desktop and mobile softphones, voicemail transcription, CRM-smart routing and the Sage AI voice agent. NO bundled Sage minutes at all: the included-minutes figure is 0 because the page says so outright. The first 30 seconds of EVERY call are free and billing is by the second with no rounding. That waiver cannot be expressed in this schema — the only included-minutes figure that reproduces it is half a minute times the number of calls, which is a function of the reader's own volume input rather than a stored constant — so THIS PLAN IS WITHHELD FROM THE COST MODEL (not modelled) instead of being modeled wrong. Modeling it overstated by exactly $0.195 per call: about +33% at a two-minute average and +100% at one minute, always against the vendor. The published rate stays recorded at $0.39 because that is what the page says; it is the derived figure that is withheld, not the source one. A second meter runs alongside: AI Transcription at $0.0198/min of live and recorded calls, on every plan, also billed by the second. Voicemail transcription is free. The page bills the two as separate meters — “Sage and AI Transcription come with every plan and are metered only as you use them” — and CallSprout's founder confirmed in writing on 2026-09-11 that Sage minutes do not include call transcription by default. Recorded as the publisher's statement, not as a figure read from the page. PRICED PER USER SEAT, which nothing else in this index is — every other vendor here prices per business. A five-person office pays five times this figure, so the headline number is not comparable with the others without that multiplication, and Sage is one included feature of a cloud phone system rather than a receptionist subscription sold on its own.",
+          "annualDiscountPct": 19.43,
+          "billingModel": "per_seat",
+          "unmodelable": "The first 30 seconds of each call are free and the remaining Sage usage is billed by the second. The cost model cannot express the per-call waiver, so no modeled total is shown.",
+          "notes": "$22.95 per user or agent per month billed monthly; $18.49 per user or agent per month billed annually. Business phone system; Sage is optional and usage-metered. The Business Core softphone is an additional $5/user/month. Sage costs $0.39/min after the first 30 seconds of each call, billed by the second. AI Transcription is a separate $0.0198/min meter. The first 30 seconds of each call are free and the remaining Sage usage is billed by the second. The cost model cannot express the per-call waiver, so no modeled total is shown.",
           "source": {
             "url": "https://callsprout.com/pricing",
-            "accessedAt": "2026-11-01"
-          },
-          "corroboration": {
-            "url": "https://callsprout.com/ai/voice-agent",
-            "accessedAt": "2026-09-09"
+            "accessedAt": "2026-12-10"
           }
         },
         {
-          "name": "Call Center (per user)",
-          "monthlyUsd": 39.95,
+          "name": "Contact Center Lite (per user)",
+          "monthlyUsd": 34.95,
           "minutesIncluded": 0,
           "callsIncluded": null,
           "overagePerMin": 0.39,
           "overagePerCall": null,
-          "annualDiscountPct": null,
-          "billingModel": "per_minute",
-          "unmodelable": "The first 30 seconds of every call are free, so the true bill depends on call count as well as minutes, and the record's included-minutes figure is one stored constant that cannot carry half a minute per call. A modeled figure here overstates by $0.195 per call — a third at a two-minute average, double at one minute — so the cell is left empty. Requested by the publisher, 2026-09-11.",
-          "notes": "$39.95 per user per month, billed monthly. Everything in Business plus call queues with hold and position, skills-based routing across agents, supervisor monitor/whisper/barge, live wallboards and queue analytics, advanced reporting, and Sage overflow and after-hours answering. Same Sage rate and the same absence of bundled minutes as Business. The first 30 seconds of EVERY call are free and billing is by the second with no rounding. That waiver cannot be expressed in this schema — the only included-minutes figure that reproduces it is half a minute times the number of calls, which is a function of the reader's own volume input rather than a stored constant — so THIS PLAN IS WITHHELD FROM THE COST MODEL (not modelled) instead of being modeled wrong. Modeling it overstated by exactly $0.195 per call: about +33% at a two-minute average and +100% at one minute, always against the vendor. The published rate stays recorded at $0.39 because that is what the page says; it is the derived figure that is withheld, not the source one. A second meter runs alongside: AI Transcription at $0.0198/min of live and recorded calls, on every plan, also billed by the second. Voicemail transcription is free. The page bills the two as separate meters — “Sage and AI Transcription come with every plan and are metered only as you use them” — and CallSprout's founder confirmed in writing on 2026-09-11 that Sage minutes do not include call transcription by default. Recorded as the publisher's statement, not as a figure read from the page. PRICED PER USER SEAT, which nothing else in this index is — every other vendor here prices per business. A five-person office pays five times this figure, so the headline number is not comparable with the others without that multiplication, and Sage is one included feature of a cloud phone system rather than a receptionist subscription sold on its own.",
+          "annualDiscountPct": 21.34,
+          "billingModel": "per_seat",
+          "unmodelable": "The first 30 seconds of each call are free and the remaining Sage usage is billed by the second. The cost model cannot express the per-call waiver, so no modeled total is shown.",
+          "notes": "$34.95 per user or agent per month billed monthly; $27.49 per user or agent per month billed annually. Everything in Business plus live wallboards, performance dashboard, scheduled reports and Smart Callback. Sage is optional and usage-metered. Sage costs $0.39/min after the first 30 seconds of each call, billed by the second. AI Transcription is a separate $0.0198/min meter. The first 30 seconds of each call are free and the remaining Sage usage is billed by the second. The cost model cannot express the per-call waiver, so no modeled total is shown.",
           "source": {
             "url": "https://callsprout.com/pricing",
-            "accessedAt": "2026-10-12"
-          },
-          "corroboration": {
-            "url": "https://callsprout.com/ai/voice-agent",
-            "accessedAt": "2026-09-09"
+            "accessedAt": "2026-12-10"
+          }
+        },
+        {
+          "name": "Contact Center Pro (per agent)",
+          "monthlyUsd": 94.95,
+          "minutesIncluded": 0,
+          "callsIncluded": null,
+          "overagePerMin": 0.39,
+          "overagePerCall": null,
+          "annualDiscountPct": 20.49,
+          "billingModel": "per_seat",
+          "unmodelable": "The first 30 seconds of each call are free and the remaining Sage usage is billed by the second. The cost model cannot express the per-call waiver, so no modeled total is shown.",
+          "notes": "$94.95 per user or agent per month billed monthly; $75.49 per user or agent per month billed annually. Contact Center Pro adds an omnichannel contact center. Sage is optional and usage-metered; agent softphone editions are add-ons. Sage costs $0.39/min after the first 30 seconds of each call, billed by the second. AI Transcription is a separate $0.0198/min meter. The first 30 seconds of each call are free and the remaining Sage usage is billed by the second. The cost model cannot express the per-call waiver, so no modeled total is shown.",
+          "source": {
+            "url": "https://callsprout.com/pricing",
+            "accessedAt": "2026-12-10"
           }
         }
       ],
@@ -1470,7 +1478,7 @@
       "integrations": [],
       "bilingual": null,
       "demoPhone": null,
-      "provenance": "Added 2026-09-09 after CallSprout's founder wrote in with the published figures for Sage, saying plainly that he was not asking for a paid listing. Every one of his six claims was checked against his own pages before anything was published, and every one held: Sage included on both plans, Business $22.95 per user per month, Call Center $39.95, usage $0.39 per minute after the first 30 seconds of each call billed by the second, 24/7 answering that captures the caller's name, number and reason and transfers with that context, and booking that works only against a compatible scheduling API. Nothing had to be rejected, rounded or restated — which is worth recording, because it is unusual. Read from https://callsprout.com/pricing in a headless browser on 2026-09-09; that page carries schema.org Offer markup for both plans at those figures, which is why it is cited rather than the page the founder named. https://callsprout.com/ai/voice-agent carries the identical figures and is attached as a second capture, but it sits on the same host, so it is one publisher saying the same thing twice rather than independent corroboration. No annual term exists on either page — the words annual, yearly and per year appear nowhere and the FAQ states \"a simple per-seat price billed monthly\" — so the annual discount is not recorded, because none exists to record — not because it was missed. Neither page names a single integration partner or makes any compliance claim, so integrations is empty and HIPAA and BAA stay unstated; a free trial exists with no published duration. TWO THINGS A READER MUST NOT BE MISLED BY, both recorded in every plan note. The price is per SEAT while every other vendor in this index prices per business, so $22.95 would otherwise read as the cheapest entry price here when a five-person office pays $114.75. And the modeled cost ignores the 30-second per-call waiver, overstating by $0.195 a call."
+      "provenance": "Added in September 2026 after the founder requested an independent listing. Re-read 2026-12-10: the public pricing page lists Business, Contact Center Lite and Contact Center Pro with monthly and annual billing. The former Call Center $39.95 plan and the prior no-annual-term statement are historical. Sage is optional and usage-metered at $0.39/min after 30 free seconds per call; transcription is a separate meter. Per-user or per-agent fees are not per-business prices. The publisher requested that the modeled cost remain blank because the per-call waiver cannot be expressed by the model."
     },
     {
       "slug": "kalyvox",
@@ -1771,12 +1779,12 @@
           "callsIncluded": null,
           "overagePerMin": null,
           "overagePerCall": null,
-          "annualDiscountPct": null,
+          "annualDiscountPct": 16.67,
           "billingModel": "flat",
-          "notes": "$199/mo billed monthly, no contract and no setup fee; AI receptionist answering 24/7 with 500 minutes a month, a business number, a website built for you, online booking, and customers, jobs, estimates and invoices in one system. No overage bill: at 500 minutes the receptionist pauses until the next billing month and calls ring the backup number supplied by the owner; without one, callers may not get through. 30-day free trial, no card required.",
+          "notes": "$199/mo billed monthly, no contract and no setup fee; AI receptionist answering 24/7 with 500 minutes a month, a business number, a website built for you, online booking, and customers, jobs, estimates and invoices in one system. No overage bill: at 500 minutes the receptionist pauses until the next billing month and calls ring the backup number supplied by the owner; without one, callers may not get through. 30-day free trial, no card required. The vendor states the receptionist can be tried in a browser during the trial; the phone number connects only after the plan is paid. Its annual option is $1,990/year ($165.83/month equivalent), available after signup.",
           "source": {
             "url": "https://fasite.org/pricing",
-            "accessedAt": "2026-11-08"
+            "accessedAt": "2026-12-10"
           }
         }
       ],
@@ -2050,6 +2058,104 @@
       ],
       "bilingual": null,
       "name": "Small Business Chatbot"
+    },
+    {
+      "slug": "skipcalls",
+      "name": "SkipCalls",
+      "domain": "skipcalls.com",
+      "hipaa": null,
+      "baa": null,
+      "bilingual": true,
+      "integrations": [
+        "ChatGPT",
+        "Google Calendar",
+        "Calendly",
+        "TidyCal",
+        "Housecall Pro",
+        "Outlook Calendar",
+        "Cal.com",
+        "Apple Calendar",
+        "Square Appointments",
+        "HubSpot",
+        "Salesforce",
+        "GoHighLevel",
+        "kvCORE",
+        "Jobber",
+        "Lofty",
+        "Follow Up Boss",
+        "Angi Leads",
+        "Thumbtack Leads",
+        "Telegram",
+        "Slack",
+        "Discord",
+        "Zapier",
+        "n8n",
+        "Make.com",
+        "Google Sheets"
+      ],
+      "provenance": "SkipCalls lists AI call answering in English and Spanish, appointment booking and call transfers. Monthly and yearly prices were read separately. The archive captured the pricing page on January 25, 2026 and named SkipCalls as an AI receptionist on May 17, 2026. On December 13, 2026, https://skipcalls.com/integrations listed the named integrations as available. We did not test the connections.",
+      "plans": [
+        {
+          "name": "Starter",
+          "monthlyUsd": 29.99,
+          "minutesIncluded": null,
+          "callsIncluded": 200,
+          "overagePerMin": null,
+          "overagePerCall": null,
+          "annualDiscountPct": 30.5,
+          "billingModel": "flat",
+          "notes": "SkipCalls lists 200 calls per month of any length, excluding spam. It says calls continue without an automatic fee or cutoff above that volume. It may suggest a different plan for sustained higher usage. One receptionist and one phone number. The seven-day trial requires a card and applies to monthly Starter. Annual billing costs $249.99 per year.",
+          "source": {
+            "url": "https://skipcalls.com/pricing",
+            "accessedAt": "2026-12-13"
+          }
+        },
+        {
+          "name": "PRO",
+          "monthlyUsd": 49.99,
+          "minutesIncluded": null,
+          "callsIncluded": 350,
+          "overagePerMin": null,
+          "overagePerCall": null,
+          "annualDiscountPct": 16.7,
+          "billingModel": "flat",
+          "notes": "SkipCalls lists 350 calls per month of any length, excluding spam. It says calls continue without an automatic fee or cutoff above that volume. It may suggest a different plan for sustained higher usage. Three receptionists and three phone numbers. Includes text and email replies. Annual billing costs $499.99 per year.",
+          "source": {
+            "url": "https://skipcalls.com/pricing",
+            "accessedAt": "2026-12-13"
+          }
+        },
+        {
+          "name": "Business",
+          "monthlyUsd": 129,
+          "minutesIncluded": 1000,
+          "callsIncluded": null,
+          "overagePerMin": 0.19,
+          "overagePerCall": null,
+          "annualDiscountPct": 16.7,
+          "billingModel": "hybrid",
+          "notes": "1,000 minutes per month with no call count limit. Ten receptionists and ten phone numbers. Extra minutes cost $0.19 each only if enabled. Annual billing costs $1,290 per year.",
+          "source": {
+            "url": "https://skipcalls.com/pricing",
+            "accessedAt": "2026-12-13"
+          }
+        },
+        {
+          "name": "Enterprise",
+          "monthlyUsd": null,
+          "minutesIncluded": null,
+          "callsIncluded": null,
+          "overagePerMin": null,
+          "overagePerCall": null,
+          "annualDiscountPct": null,
+          "billingModel": "custom",
+          "notes": "Custom rate starting at 1,500 minutes per month. The number of receptionists and phone numbers is configurable.",
+          "source": {
+            "url": "https://skipcalls.com/pricing",
+            "accessedAt": "2026-12-13"
+          }
+        }
+      ]
     }
   ]
 }
