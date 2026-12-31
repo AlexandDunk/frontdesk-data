@@ -1,12 +1,13 @@
 {
   "category": "in-ear-monitors",
   "generatedAt": "2026-07-12",
-  "methodologyNotes": "Covers wired in-ear monitors (IEMs) — in-ear earphones sold to consumers, musicians, and audiophiles primarily for wired listening — with a published US MSRP or typical street price in USD. Includes single- and multi-driver models across dynamic, balanced-armature, planar-magnetic, electrostatic, and hybrid/tribrid topologies. Excludes true-wireless earbuds (see wireless-earbuds), open-ear/bone-conduction models, and custom-molded (CIEM) commissions; universal-fit versions of pro monitors are included. Price is US MSRP at launch, or typical street price where no formal MSRP exists, in USD. driverType is the overall topology enum: 'dynamic' | 'balanced-armature' | 'planar-magnetic' | 'electrostatic' | 'hybrid' | 'tribrid'. driverConfig is the per-earpiece driver complement as published, using DD (dynamic driver), BA (balanced armature), planar, and EST (electrostatic) — e.g. '1DD', '2DD+4BA', 'single planar'. impedanceOhms is rated nominal impedance in ohms (Ω) at 1 kHz. sensitivityDbMw is rated sensitivity in dB SPL per milliwatt (dB/mW) at 1 kHz; null when the manufacturer publishes only dB/Vrms. frequencyResponseHz is the manufacturer-published response range as a 'low-high' string in Hz. connectorType is the detachable-cable connector enum: '2pin-0.78mm' | 'mmcx' | 'qdc' | 'a2dc' | 'pentaconn-ear' | 'fixed' (non-detachable, hardwired cable). cableDetachable is a boolean (true if the cable can be swapped by the user). plugTermination is the included/primary source plug enum: '3.5mm' | '4.4mm' | '2.5mm' | 'usb-c' | 'modular' (swappable plug system). shellMaterial is the primary shell/faceplate material as published: e.g. 'resin' | 'acrylic' | 'aluminum' | 'stainless-steel' | 'titanium' | 'zinc-alloy' | 'liquid-metal'. weightGrams is the mass of a single earpiece in grams without cable; null when not disclosed.",
+  "methodologyNotes": "Covers wired in-ear monitors (IEMs) — in-ear earphones sold to consumers, musicians, and audiophiles primarily for wired listening — with a published US MSRP or typical street price in USD. Includes single- and multi-driver models across dynamic, balanced-armature, planar-magnetic, electrostatic, and hybrid/tribrid topologies. Excludes true-wireless earbuds (see wireless-earbuds), open-ear/bone-conduction models, and custom-molded (CIEM) commissions; universal-fit versions of pro monitors are included. Price is US MSRP at launch, or typical street price where no formal MSRP exists, in USD. driverType is the overall topology enum: 'dynamic' | 'balanced-armature' | 'planar-magnetic' | 'electrostatic' | 'hybrid' | 'tribrid'. driverConfig is the per-earpiece driver complement as published, using DD (dynamic driver), BA (balanced armature), planar, and EST (electrostatic) — e.g. '1DD', '2DD+4BA', 'single planar'. impedanceOhms is rated nominal impedance in ohms (Ω) at 1 kHz. sensitivityDbMw is rated sensitivity in dB SPL per milliwatt (dB/mW) at 1 kHz; null when the manufacturer publishes only dB/Vrms. frequencyResponseHz is the manufacturer-published response range as a 'low-high' string in Hz. connectorType is the detachable-cable connector enum: '2pin-0.78mm' | 'mmcx' | 'qdc' | 'a2dc' | 'pentaconn-ear' | 'fixed' (non-detachable, hardwired cable). cableDetachable is a boolean (true if the cable can be swapped by the user). plugTermination is the included/primary source plug enum: '3.5mm' | '4.4mm' | '2.5mm' | 'usb-c' | 'modular' (swappable plug system). shellMaterial is the primary shell/faceplate material as published: e.g. 'resin' | 'acrylic' | 'aluminum' | 'stainless-steel' | 'titanium' | 'zinc-alloy' | 'liquid-metal'. weightGrams is the mass of a single earpiece in grams without cable; null when not disclosed. Sensitivity figures in dB at 1 V and dB at 1 mW are compared separately. Higher sensitivity means more output at the stated input. It does not measure sound quality.",
   "specKeys": [
     "driverType",
     "driverConfig",
     "impedanceOhms",
     "sensitivityDbMw",
+    "sensitivityDbV",
     "frequencyResponseHz",
     "connectorType",
     "cableDetachable",
@@ -33,7 +34,8 @@
         "cableDetachable": true,
         "plugTermination": "3.5mm",
         "shellMaterial": "resin",
-        "weightGrams": null
+        "weightGrams": null,
+        "sensitivityDbV": 120
       },
       "source": {
         "url": "https://moondroplab.com/en/products/blessing3",
@@ -69,7 +71,8 @@
         "cableDetachable": true,
         "plugTermination": null,
         "shellMaterial": "resin",
-        "weightGrams": null
+        "weightGrams": null,
+        "sensitivityDbV": 123
       },
       "source": {
         "url": "https://truthear.com/products/nova",
@@ -77,7 +80,7 @@
       },
       "corroboration": {
         "url": "https://shenzhenaudio.com/products/truthear-nova-1dd-4ba-in-ear-headphone",
-        "accessedAt": "2026-12-23"
+        "accessedAt": "2026-12-30"
       },
       "image": {
         "url": "https://img.frontdeskreview.com/products/truthear-nova.jpg?v=724ba0be61",
@@ -105,11 +108,12 @@
         "cableDetachable": true,
         "plugTermination": "3.5mm",
         "shellMaterial": "amorphous-metal",
-        "weightGrams": 6
+        "weightGrams": 6,
+        "sensitivityDbV": 118
       },
       "source": {
         "url": "https://us.sennheiser-hearing.com/products/ie-600",
-        "accessedAt": "2026-12-23"
+        "accessedAt": "2026-12-30"
       },
       "corroboration": {
         "url": "https://www.soundguys.com/sennheiser-ie-600-review-87998/",
@@ -141,7 +145,8 @@
         "cableDetachable": true,
         "plugTermination": "3.5mm",
         "shellMaterial": null,
-        "weightGrams": null
+        "weightGrams": null,
+        "sensitivityDbV": null
       },
       "source": {
         "url": "https://www.sweetwater.com/store/detail/SE846G2CL--shure-se846g2-sound-isolating-earphones-clear",
@@ -177,7 +182,8 @@
         "cableDetachable": true,
         "plugTermination": "3.5mm",
         "shellMaterial": "zirconium-alloy",
-        "weightGrams": 26
+        "weightGrams": 26,
+        "sensitivityDbV": null
       },
       "source": {
         "url": "https://www.sony.co.in/electronics/hd-headphones/ier-z1r/specifications",
@@ -213,11 +219,12 @@
         "cableDetachable": true,
         "plugTermination": "modular",
         "shellMaterial": null,
-        "weightGrams": 5
+        "weightGrams": 5,
+        "sensitivityDbV": 108
       },
       "source": {
         "url": "https://www.linsoul.com/products/7hz-timeless-ii?currency=USD",
-        "accessedAt": "2026-12-23"
+        "accessedAt": "2026-12-30"
       },
       "corroboration": {
         "url": "https://audio46.com/blogs/headphones/7hz-timeless-ii-review",
@@ -249,11 +256,12 @@
         "cableDetachable": true,
         "plugTermination": "3.5mm",
         "shellMaterial": "zinc-alloy",
-        "weightGrams": null
+        "weightGrams": null,
+        "sensitivityDbV": null
       },
       "source": {
         "url": "https://mezeaudio.com/products/alba",
-        "accessedAt": "2026-12-23"
+        "accessedAt": "2026-12-30"
       },
       "corroboration": {
         "url": "https://bloomaudio.com/products/meze-audio-alba",
@@ -285,11 +293,12 @@
         "cableDetachable": true,
         "plugTermination": "3.5mm",
         "shellMaterial": "aluminum",
-        "weightGrams": null
+        "weightGrams": null,
+        "sensitivityDbV": null
       },
       "source": {
         "url": "https://etymotic.com/products/er4xr-earphones",
-        "accessedAt": "2026-12-23"
+        "accessedAt": "2026-12-30"
       },
       "corroboration": {
         "url": "https://headfonics.com/the-er4xr-by-etymotic/",
@@ -321,11 +330,12 @@
         "cableDetachable": true,
         "plugTermination": "3.5mm",
         "shellMaterial": "aluminum",
-        "weightGrams": null
+        "weightGrams": null,
+        "sensitivityDbV": null
       },
       "source": {
         "url": "https://www.64audio.com/products/u12t",
-        "accessedAt": "2026-12-23"
+        "accessedAt": "2026-12-30"
       },
       "corroboration": {
         "url": "https://www.headamp.com/products/64-audio-u12t",
@@ -357,7 +367,8 @@
         "cableDetachable": true,
         "plugTermination": "3.5mm",
         "shellMaterial": null,
-        "weightGrams": null
+        "weightGrams": null,
+        "sensitivityDbV": null
       },
       "source": {
         "url": "https://hifiman.com/products/detail/316",

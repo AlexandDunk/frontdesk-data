@@ -1,7 +1,7 @@
 {
   "vertical": "managed-postgres",
   "generatedAt": "2026-09-29",
-  "methodologyNotes": "Prices sourced by fetching each vendor's official pricing page on 2026-06-14. Supabase (supabase.com/pricing): all plan prices fetched directly; HIPAA confirmed as paid add-on on Team/Enterprise. Neon (neon.com/pricing and neon.com/docs/introduction/plans): Free confirmed at $0; Launch and Scale are pure pay-as-you-go with no monthly minimum — monthlyUsd recorded as null per billing-model rules; HIPAA confirmed available on Scale with additional charge. PlanetScale (planetscale.com/pricing): pricing is per-SKU metered (arm64/x86-64, HA vs Non-HA), no flat tier — smallest entry is $5/mo for PS-5 Non-HA; recorded as custom billing. Aiven (aiven.io/postgresql): Free=$0, Developer=$5/mo, Startup from $75/mo, Business from $180/mo confirmed; Premium plan exists but specific price not shown on fetched page — recorded as null; HIPAA compliance confirmed since 2018 via aiven.io/security-compliance; BAA not explicitly confirmed on page — baa=null. Railway (railway.com/pricing + docs.railway.com/reference/pricing/plans): Hobby=$5/mo, Pro=$20/mo/seat confirmed; resource rates confirmed ($10/GB-mo RAM, $20/vCPU-mo, $0.15/GB-mo volume, $0.05/GB egress). Render (render.com/docs/postgresql-legacy-instance-types): legacy instance pricing Starter=$7, Standard=$20, Pro=$95, Pro Plus=$185 confirmed; the newer flexible-plan pricing page renders no dollar amounts; legacy prices noted as applicable to existing databases (new databases use flexible plans whose exact instance prices were not retrievable). CockroachDB (cockroachlabs.com/pricing): Basic free tier confirmed (50M RUs + 10 GiB/mo free); Standard at $0.18/hr per 2 vCPUs and Advanced at $0.60/hr per 4 vCPUs confirmed; HIPAA-ready confirmed on Advanced plan. All telephony fields (minutesIncluded, callsIncluded, overagePerMin, overagePerCall) are null — this is a non-telephony vertical.",
+  "methodologyNotes": "Prices sourced by fetching each vendor's official pricing page on 2026-06-14. Supabase (supabase.com/pricing): all plan prices fetched directly; HIPAA confirmed as paid add-on on Team/Enterprise. Neon (neon.com/pricing and neon.com/docs/introduction/plans): Free confirmed at $0; Launch and Scale are pure pay-as-you-go with no monthly minimum — monthlyUsd recorded as null per billing-model rules; HIPAA confirmed available on Scale with additional charge. PlanetScale (planetscale.com/pricing): pricing is per-SKU metered (arm64/x86-64, HA vs Non-HA), no flat tier — smallest entry is $5/mo for PS-5 Non-HA; recorded as custom billing. Aiven (aiven.io/pricing/postgresql, checked 2026-12-29) lists Free at $0 and Developer at $5 a month. Startup starts at $75, Business at $180 and Premium at $270 per month. Aiven reports hourly rates for those three tiers. The earlier compliance review cited aiven.io/security-compliance for HIPAA and did not verify a BAA. Railway (railway.com/pricing + docs.railway.com/reference/pricing/plans): Hobby=$5/mo, Pro=$20/mo/seat confirmed; resource rates confirmed ($10/GB-mo RAM, $20/vCPU-mo, $0.15/GB-mo volume, $0.05/GB egress). Render (render.com/docs/postgresql-legacy-instance-types): legacy instance pricing Starter=$7, Standard=$20, Pro=$95, Pro Plus=$185 confirmed; the newer flexible-plan pricing page renders no dollar amounts; legacy prices noted as applicable to existing databases (new databases use flexible plans whose exact instance prices were not retrievable). CockroachDB (cockroachlabs.com/pricing): Basic free tier confirmed (50M RUs + 10 GiB/mo free); Standard at $0.18/hr per 2 vCPUs and Advanced at $0.60/hr per 4 vCPUs confirmed; HIPAA-ready confirmed on Advanced plan. All telephony fields (minutesIncluded, callsIncluded, overagePerMin, overagePerCall) are null — this is a non-telephony vertical.",
   "vendors": [
     {
       "slug": "supabase",
@@ -25,7 +25,7 @@
           "notes": "2 active projects max; 500 MB database size; 50,000 monthly active users; 5 GB egress; 1 GB file storage. Project pauses after 1 week inactivity.",
           "source": {
             "url": "https://supabase.com/pricing",
-            "accessedAt": "2026-12-20"
+            "accessedAt": "2026-12-27"
           }
         },
         {
@@ -70,7 +70,7 @@
           "notes": "Contact sales. Designated support manager, 24×7×365 premium support, HIPAA available as paid add-on.",
           "source": {
             "url": "https://supabase.com/pricing",
-            "accessedAt": "2026-12-12"
+            "accessedAt": "2026-12-27"
           }
         }
       ],
@@ -156,7 +156,7 @@
           "notes": "Free with no time limit or credit card required. Up to 100 projects. Each includes 100 CU-hours and 5 GB of network transfer per month. Exhausting either suspends compute for that project until the next billing period. Postgres storage is 1 GB per project with a 20 GB total limit. Operations that increase storage fail if either storage limit is exceeded.",
           "source": {
             "url": "https://neon.com/pricing",
-            "accessedAt": "2026-12-20"
+            "accessedAt": "2026-12-28"
           },
           "corroboration": {
             "url": "https://neon.com/docs/introduction/plans",
@@ -393,7 +393,7 @@
         "pgvector",
         "Apache Kafka"
       ],
-      "provenance": "Prices fetched from https://aiven.io/postgresql on 2026-06-14. Free=$0, Developer=$5/mo, Startup from $75/mo, Business from $180/mo confirmed. Premium plan tier exists (per backup-retention docs) but specific monthly price was not shown on the fetched pricing page — no monthly price is recorded. HIPAA compliance confirmed since 2018 via https://aiven.io/security-compliance (ISO 27001, SOC 2, PCI DSS, HIPAA). BAA not explicitly confirmed on fetched pages — no BAA is recorded. 'Starting from' prices reflect entry-level cloud/region configurations; actual price varies by cloud provider and region.",
+      "provenance": "On December 29, 2026 the PostgreSQL pricing page listed Free at $0 and Developer at $5 a month. The monthly starting prices for Startup, Business and Premium were $75, $180 and $270. Aiven also lists Hobbyist from $12 a month. Cloud, region and configuration affect the bill. The service is metered hourly. The June 2026 compliance review cited https://aiven.io/security-compliance for HIPAA. It did not establish whether a BAA was available.",
       "plans": [
         {
           "name": "Free",
@@ -404,10 +404,10 @@
           "overagePerCall": null,
           "annualDiscountPct": null,
           "billingModel": "flat",
-          "notes": "Single node, 1 CPU, 1 GB RAM, 1 GB storage. No backup retention. Subject to acceptable use policy.",
+          "notes": "$0/month for one dedicated VM with 1 CPU, 1 GB of RAM and 1 GB of storage. One disaster recovery backup. No choice of cloud or region, integrations or connection pooling.",
           "source": {
-            "url": "https://aiven.io/postgresql",
-            "accessedAt": "2026-11-26"
+            "url": "https://aiven.io/pricing/postgresql",
+            "accessedAt": "2026-12-29"
           }
         },
         {
@@ -419,10 +419,10 @@
           "overagePerCall": null,
           "annualDiscountPct": null,
           "billingModel": "flat",
-          "notes": "For test and personal projects. No backup retention. Single node.",
+          "notes": "$5/month for one dedicated VM with 1 CPU, 1 GB of RAM and 8 GB of storage. One disaster recovery backup. No choice of cloud or region, integrations or connection pooling.",
           "source": {
-            "url": "https://aiven.io/postgresql",
-            "accessedAt": "2026-11-26"
+            "url": "https://aiven.io/pricing/postgresql",
+            "accessedAt": "2026-12-29"
           }
         },
         {
@@ -433,11 +433,11 @@
           "overagePerMin": null,
           "overagePerCall": null,
           "annualDiscountPct": null,
-          "billingModel": "flat",
-          "notes": "Starting from $75/mo; actual price varies by cloud and region. 2-day backup retention. For test environments with high-performance needs.",
+          "billingModel": "custom",
+          "notes": "From $75/month ($0.10/hour) for one dedicated VM. Billed by the hour. The price depends on cloud, region and configuration. Point-in-time recovery covers 2 days.",
           "source": {
-            "url": "https://aiven.io/postgresql",
-            "accessedAt": "2026-11-01"
+            "url": "https://aiven.io/pricing/postgresql",
+            "accessedAt": "2026-12-29"
           }
         },
         {
@@ -448,26 +448,26 @@
           "overagePerMin": null,
           "overagePerCall": null,
           "annualDiscountPct": null,
-          "billingModel": "flat",
-          "notes": "Starting from $180/mo; actual price varies by cloud and region. 14-day backup retention. 2-node HA with optional synchronous replication. For business-critical production workloads.",
+          "billingModel": "custom",
+          "notes": "From $180/month ($0.25/hour) for two dedicated VMs with high availability. Billed by the hour. The price depends on cloud, region and configuration. Point-in-time recovery covers 14 days.",
           "source": {
-            "url": "https://aiven.io/postgresql",
-            "accessedAt": "2026-11-01"
+            "url": "https://aiven.io/pricing/postgresql",
+            "accessedAt": "2026-12-29"
           }
         },
         {
           "name": "Premium",
-          "monthlyUsd": null,
+          "monthlyUsd": 270,
           "minutesIncluded": null,
           "callsIncluded": null,
           "overagePerMin": null,
           "overagePerCall": null,
           "annualDiscountPct": null,
           "billingModel": "custom",
-          "notes": "Highest tier; 30-day backup retention; 3-node HA with synchronous replication. Specific monthly price not shown on fetched pricing page — use Aiven pricing calculator at aiven.io/pricing/calculator for exact quote.",
+          "notes": "From $270/month ($0.37/hour) for three dedicated VMs, including a second standby. Billed by the hour. The price depends on cloud, region and configuration. Point-in-time recovery covers 30 days.",
           "source": {
             "url": "https://aiven.io/pricing/postgresql",
-            "accessedAt": "2026-06-14"
+            "accessedAt": "2026-12-29"
           },
           "corroboration": {
             "url": "https://aiven.io/security-compliance",
@@ -498,11 +498,11 @@
           "AWS / GCP / Azure"
         ],
         "limits": [
-          "Free: single node, 1 CPU, 1 GB RAM, 1 GB storage, no backup retention",
-          "Developer ($5/mo): single node, no backup retention — not for production",
-          "Startup ($75+/mo): 2-day backup retention",
-          "Business ($180+/mo): 14-day backup retention, 2-node HA",
-          "Premium: 30-day backup retention, 3-node HA — price varies by cloud/region"
+          "Free has 1 GB of storage and a single backup for disaster recovery.",
+          "Developer has 8 GB of storage and a single backup for disaster recovery.",
+          "Startup includes one VM and 2 days of point-in-time recovery.",
+          "Business includes two VMs, high availability and 14 days of point-in-time recovery.",
+          "Premium includes three VMs, a second standby and 30 days of point-in-time recovery."
         ],
         "keyFeatures": [
           "Dedicated VMs with no multi-tenancy — full isolation per customer",
@@ -687,7 +687,7 @@
           "notes": "Legacy instance type — not available for new databases. 256 MB RAM, 0.1 vCPU, 1 GB storage, up to 97 connections. Existing databases only.",
           "source": {
             "url": "https://render.com/docs/postgresql-legacy-instance-types",
-            "accessedAt": "2026-11-26"
+            "accessedAt": "2026-12-28"
           }
         },
         {
@@ -702,7 +702,7 @@
           "notes": "Legacy instance type — not available for new databases. 1 GB RAM, 1 vCPU, 16 GB storage, up to 97 connections. Existing databases only.",
           "source": {
             "url": "https://render.com/docs/postgresql-legacy-instance-types",
-            "accessedAt": "2026-11-26"
+            "accessedAt": "2026-12-28"
           }
         },
         {
@@ -717,7 +717,7 @@
           "notes": "Legacy instance type — not available for new databases. 4 GB RAM, 2 vCPU, 96 GB storage, up to 97 connections. Existing databases only.",
           "source": {
             "url": "https://render.com/docs/postgresql-legacy-instance-types",
-            "accessedAt": "2026-11-26"
+            "accessedAt": "2026-12-28"
           }
         },
         {
@@ -732,7 +732,7 @@
           "notes": "Legacy instance type — not available for new databases. 8 GB RAM, 4 vCPU, 256 GB storage, up to 197 connections. Existing databases only.",
           "source": {
             "url": "https://render.com/docs/postgresql-legacy-instance-types",
-            "accessedAt": "2026-11-26"
+            "accessedAt": "2026-12-28"
           }
         },
         {
@@ -963,7 +963,7 @@
           "notes": "Free forever, no card: 200k operations a month, 2 GB storage, 50 databases; 1M compute requests a month.",
           "source": {
             "url": "https://www.prisma.io/pricing",
-            "accessedAt": "2026-12-16"
+            "accessedAt": "2026-12-28"
           }
         },
         {
@@ -979,7 +979,7 @@
           "notes": "$10/mo: 1M operations a month then $8 per million; 10 GB storage then $2.00 per GB; 1,000 databases; 7-day daily backups.",
           "source": {
             "url": "https://www.prisma.io/pricing",
-            "accessedAt": "2026-12-16"
+            "accessedAt": "2026-12-28"
           }
         },
         {
@@ -995,7 +995,7 @@
           "notes": "$49/mo: 10M operations a month then $2 per million; 50 GB storage then $1.50 per GB; 7-day daily backups.",
           "source": {
             "url": "https://www.prisma.io/pricing",
-            "accessedAt": "2026-12-16"
+            "accessedAt": "2026-12-28"
           }
         },
         {
@@ -1011,7 +1011,7 @@
           "notes": "$129/mo: 50M operations a month then $1 per million; 100 GB storage; 30-day backup retention; the plan that carries a signed BAA for HIPAA, SOC 2 and ISO 27001.",
           "source": {
             "url": "https://www.prisma.io/pricing",
-            "accessedAt": "2026-12-16"
+            "accessedAt": "2026-12-28"
           }
         }
       ],

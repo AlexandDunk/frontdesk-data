@@ -129,13 +129,27 @@
       "releaseDate": "2025",
       "priceUsd": 330,
       "priceNote": "StorageReview review (dated May 26, 2025) lists Amazon US pricing at time of writing verbatim: \"Kingston 2TB FURY: $330\" (also \"Kingston 1TB FURY: $204\" and \"Kingston 4TB FURY: $599\"). Figure used is $330 for the 2,048GB (2TB) variant. Amazon's own listing showed EUR (Germany locale) so was not used for USD.",
+      "specSources": {
+        "randomReadKiops": {
+          "method": "reviewed",
+          "value": 2200,
+          "reads": [
+            {
+              "url": "https://www.tomshardware.com/pc-components/ssds/kingston-fury-renegade-g5-2tb-ssd-review",
+              "accessedAt": "2026-12-27",
+              "quote": "Random Read 2,200K IOPS 2,200K IOPS 2,200K IOPS",
+              "fingerprint": "5ce00269be7a710f887499b078ef8c160af75bfb2795cbbe5459b13c4fd8a482"
+            }
+          ]
+        }
+      },
       "specs": {
         "capacityOptionsTb": "1, 2, 4",
         "formFactor": "M.2 2280",
         "interface": "PCIe 5.0 x4 NVMe",
         "seqReadMbps": 14800,
         "seqWriteMbps": 14000,
-        "randomReadKiops": null,
+        "randomReadKiops": 2200,
         "randomWriteKiops": null,
         "nandType": "3D TLC",
         "hasDramCache": true,
@@ -148,7 +162,7 @@
       },
       "corroboration": {
         "url": "https://www.gigaparts.com/kingston-fury-renegade-g5-1tb-pcie-5-0-nvme-m-2-ssd-sfyr2s-1t0.html",
-        "accessedAt": "2026-12-23"
+        "accessedAt": "2026-12-30"
       },
       "image": {
         "url": "https://img.frontdeskreview.com/products/kingston-fury-renegade-g5.jpg?v=ae64b1926e",
@@ -181,7 +195,7 @@
       },
       "source": {
         "url": "https://www.corsair.com/us/en/p/data-storage/cssd-f2000gbmp700pnh/mp700-pro-2tb-pcie-gen5-x4-nvme-2-0-m-2-ssd-cssd-f2000gbmp700pnh",
-        "accessedAt": "2026-12-23"
+        "accessedAt": "2026-12-30"
       },
       "corroboration": {
         "url": "https://www.storagereview.com/review/corsair-mp700-pro-gen5-ssd-review",
@@ -203,14 +217,42 @@
       "releaseDate": "2023",
       "priceUsd": 189.99,
       "priceNote": "US retail $189.99 for the 1TB variant (model ZP1000GM3A004), cited as the Amazon price at time of review in the Tom's Hardware review (published 7 July 2023). The review states Seagate's MSRP is lower but does not give the figure. Verbatim \"$189.99\".",
+      "specSources": {
+        "randomReadKiops": {
+          "method": "reviewed",
+          "value": 1490,
+          "reads": [
+            {
+              "url": "https://www.tomshardware.com/reviews/seagate-firecuda-540-ssd-review",
+              "accessedAt": "2026-12-27",
+              "quote": "1.49M / 1.50M random read and write IOPS",
+              "fingerprint": "58a307e6eeffbde6dc360a520da3322d6c022c2a6ae17e6a03dfcfa7452df074"
+            }
+          ],
+          "note": "Rated maximum for the 2 TB model, equivalent to 1.49 million IOPS."
+        },
+        "randomWriteKiops": {
+          "method": "reviewed",
+          "value": 1500,
+          "reads": [
+            {
+              "url": "https://www.tomshardware.com/reviews/seagate-firecuda-540-ssd-review",
+              "accessedAt": "2026-12-27",
+              "quote": "1.49M / 1.50M random read and write IOPS",
+              "fingerprint": "58a307e6eeffbde6dc360a520da3322d6c022c2a6ae17e6a03dfcfa7452df074"
+            }
+          ],
+          "note": "The 1 TB and 2 TB models are both rated at 1.50 million random write IOPS."
+        }
+      },
       "specs": {
         "capacityOptionsTb": "1, 2",
         "formFactor": "M.2 2280",
         "interface": "PCIe 5.0 x4 NVMe",
         "seqReadMbps": 10000,
         "seqWriteMbps": 10000,
-        "randomReadKiops": null,
-        "randomWriteKiops": null,
+        "randomReadKiops": 1490,
+        "randomWriteKiops": 1500,
         "nandType": "TLC",
         "hasDramCache": true,
         "enduranceTbw": 1000,

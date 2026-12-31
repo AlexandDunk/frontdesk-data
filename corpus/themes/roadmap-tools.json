@@ -1,7 +1,7 @@
 {
   "vertical": "roadmap-tools",
   "generatedAt": "2026-09-28",
-  "methodologyNotes": "Self-serve USD pricing for leading product roadmap tools was fetched from each vendor's official pricing page on 2026-06-15. monthlyUsd records the effective monthly cost at the annual-billing rate (the most common published price) for the smallest paid unit; where a vendor publishes month-to-month rates they are captured in plan notes with annualDiscountPct set. Quote-only / contact-sales tiers carry monthlyUsd=null. Roadmunk was acquired by Tempo and now redirects to tempo.io/pricing/roadmaps — that page was fetched and is the authoritative source. ProdPad's pricing page does not render dollar amounts without JS execution; GetApp and SoftwareAdvice both indicate a $24/month starting figure, used as a fallback and noted accordingly. airfocus removed public pricing from its website (both plans now say 'Request pricing'); GetApp (accessed same date) shows a $59/user/month Core plan — that figure is included with a caveat noting it may reflect an older pricing structure. Aha! Roadmaps: the main aha.io/pricing page advertises $59/user/month as a blended entry point for the platform; the product-specific page aha.io/roadmaps/pricing lists Premium at $74.59, Enterprise at $124.99, Enterprise+ at $149 — the product-specific page is used as it is more granular. minutesIncluded, callsIncluded, overagePerMin, and overagePerCall are null on every plan (non-telephony product category). hipaa/baa/bilingual are null unless explicitly stated by the vendor.",
+  "methodologyNotes": "Self-serve USD pricing for leading product roadmap tools was fetched from each vendor's official pricing page on 2026-06-15. The original collection used annualized prices for the smallest paid unit. The corrected Aha! Roadmaps Enterprise entry uses the monthly billing option and lists the annual rate separately. Quote-only / contact-sales tiers carry monthlyUsd=null. Roadmunk was acquired by Tempo and now redirects to tempo.io/pricing/roadmaps — that page was fetched and is the authoritative source. ProdPad's pricing page does not render dollar amounts without JS execution; GetApp and SoftwareAdvice both indicate a $24/month starting figure, used as a fallback and noted accordingly. airfocus removed public pricing from its website (both plans now say 'Request pricing'); GetApp (accessed same date) shows a $59/user/month Core plan — that figure is included with a caveat noting it may reflect an older pricing structure. Aha! Roadmaps: the main aha.io/pricing page advertises $59/user/month as a blended entry point for the platform; the Enterprise entry uses the product-specific Roadmaps page and distinguishes paid users from free reviewers and viewers. minutesIncluded, callsIncluded, overagePerMin, and overagePerCall are null on every plan (non-telephony product category). hipaa/baa/bilingual are null unless explicitly stated by the vendor.",
   "vendors": [
     {
       "slug": "productboard",
@@ -89,7 +89,7 @@
           "notes": "Contact sales. Minimum 5 maker seats. Adds SSO, SCIM, advanced security, and live onboarding and customer support. Custom pricing only.",
           "source": {
             "url": "https://www.productboard.com/pricing/",
-            "accessedAt": "2026-11-26"
+            "accessedAt": "2026-12-28"
           }
         }
       ],
@@ -161,7 +161,7 @@
         "Slack",
         "Microsoft Teams"
       ],
-      "provenance": "Prices from aha.io/roadmaps/pricing on 2026-06-15 (product-specific tier page). Main aha.io/pricing page advertises $59/user as a blended platform entry price; roadmaps-specific page lists Premium at $74.59 which is used as the authoritative per-product price.",
+      "provenance": "The Aha! Roadmaps Enterprise card lists separate monthly and annual starting prices per paid user. The Enterprise+ offer is a separate annual-only plan.",
       "plans": [
         {
           "name": "Premium",
@@ -181,18 +181,18 @@
         },
         {
           "name": "Enterprise",
-          "monthlyUsd": 124.99,
+          "monthlyUsd": 124,
           "minutesIncluded": null,
           "callsIncluded": null,
           "overagePerMin": null,
           "overagePerCall": null,
-          "annualDiscountPct": null,
+          "annualDiscountPct": 20,
           "billingModel": "per_seat",
           "setupFeeUsd": 0,
-          "notes": "$124.99/user/mo; annual billing. Unlimited read-only reviewers and viewers included at no extra charge. Adds advanced security, SSO, SCIM, and priority support.",
+          "notes": "Aha! Roadmaps Enterprise starts at $124 per paid user per month with monthly billing or $99 with annual billing. Only workspace owners and contributors are billed. Reviewers and viewers are free. The pricing FAQ describes a 3% annual price adjustment.",
           "source": {
             "url": "https://www.aha.io/roadmaps/pricing",
-            "accessedAt": "2026-06-15"
+            "accessedAt": "2026-12-28"
           }
         },
         {
@@ -332,7 +332,7 @@
           "notes": "Contact sales. For 5,000+ tracked users. Adds SSO integrations, CRM integrations (Salesforce, HubSpot), custom admin roles, dedicated support, security review.",
           "source": {
             "url": "https://canny.io/pricing",
-            "accessedAt": "2026-11-26"
+            "accessedAt": "2026-12-28"
           }
         }
       ],
@@ -425,7 +425,7 @@
           "notes": "$19/editor/mo billed annually. Single roadmapper use case. Includes unlimited roadmaps, one-way Jira/Azure syncs, shareable roadmaps, 3 included reviewer seats. ISO/IEC 27001:2013 certified. 14-day free trial.",
           "source": {
             "url": "https://www.tempo.io/pricing/roadmaps",
-            "accessedAt": "2026-11-01"
+            "accessedAt": "2026-12-28"
           },
           "corroboration": {
             "url": "https://www.getapp.com/project-management-planning-software/a/roadmunk/pricing/",
@@ -465,7 +465,7 @@
           "notes": "$99/editor/mo billed annually. For scaling teams. Adds advanced visualizations, real-time publishing, usage reports, SSO, two-way syncs included (no add-on fee), 10 reviewer seats.",
           "source": {
             "url": "https://www.tempo.io/pricing/roadmaps",
-            "accessedAt": "2026-11-01"
+            "accessedAt": "2026-12-28"
           },
           "corroboration": {
             "url": "https://www.getapp.com/project-management-planning-software/a/roadmunk/pricing/",
@@ -484,7 +484,7 @@
           "notes": "Custom pricing, billed annually. Adds private cloud deployment, advanced customization, unlimited reviewer count. Contact Tempo sales.",
           "source": {
             "url": "https://www.tempo.io/pricing/roadmaps",
-            "accessedAt": "2026-12-15"
+            "accessedAt": "2026-12-28"
           }
         }
       ],
@@ -591,7 +591,7 @@
           "notes": "ProdPad Enterprise for large organizations. Custom pricing via sales. Supports invoicing, multi-year discounts, and bank transfer payment.",
           "source": {
             "url": "https://www.prodpad.com/pricing/",
-            "accessedAt": "2026-11-01"
+            "accessedAt": "2026-12-28"
           }
         }
       ],
@@ -693,7 +693,7 @@
           "notes": "Request pricing via sales. Adds portfolio management, capacity planning, unlimited product hierarchy, Salesforce integration, SSO enforcement, IP whitelisting, SCIM provisioning, dedicated CSM.",
           "source": {
             "url": "https://airfocus.com/pricing/",
-            "accessedAt": "2026-11-01"
+            "accessedAt": "2026-12-28"
           }
         }
       ],
@@ -788,7 +788,7 @@
           "notes": "$19/editor/mo billed annually; $24/editor/mo month-to-month. Single workspace. Unlimited free contributors and viewers. 14-day free trial (no credit card). Good for individual PMs or small teams.",
           "source": {
             "url": "https://craft.io/pricing",
-            "accessedAt": "2026-12-16"
+            "accessedAt": "2026-12-28"
           }
         },
         {
@@ -804,7 +804,7 @@
           "notes": "$79/editor/mo billed annually; $99/editor/mo month-to-month. Unlimited workspaces. Optional add-ons (OKRs & Product Strategy, Feedback portal, Capacity planning) available at $15/editor/mo annual or $20/editor/mo monthly. Users with paid licenses are not double-billed across workspaces.",
           "source": {
             "url": "https://craft.io/pricing",
-            "accessedAt": "2026-12-16"
+            "accessedAt": "2026-12-28"
           }
         },
         {
